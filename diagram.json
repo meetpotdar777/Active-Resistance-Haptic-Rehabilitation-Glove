@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "author": "Tinkered — Variable-Stiffness Haptic Rehabilitation Glove",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 220, "left": 220, "attrs": {} },
+
+    { "type": "wokwi-potentiometer", "id": "pot0", "top": 20,  "left": -60, "attrs": { "label": "FSR Thumb" } },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 100, "left": -60, "attrs": { "label": "FSR Index" } },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": 180, "left": -60, "attrs": { "label": "FSR Middle" } },
+    { "type": "wokwi-potentiometer", "id": "pot3", "top": 260, "left": -60, "attrs": { "label": "FSR Ring" } },
+    { "type": "wokwi-potentiometer", "id": "pot4", "top": 340, "left": -60, "attrs": { "label": "FSR Pinky" } },
+
+    { "type": "wokwi-servo", "id": "srv0", "top": 20,  "left": 560, "attrs": { "label": "Servo Thumb" } },
+    { "type": "wokwi-servo", "id": "srv1", "top": 110, "left": 560, "attrs": { "label": "Servo Index" } },
+    { "type": "wokwi-servo", "id": "srv2", "top": 200, "left": 560, "attrs": { "label": "Servo Middle" } },
+    { "type": "wokwi-servo", "id": "srv3", "top": 290, "left": 560, "attrs": { "label": "Servo Ring" } },
+    { "type": "wokwi-servo", "id": "srv4", "top": 380, "left": 560, "attrs": { "label": "Servo Pinky" } }
+  ],
+  "connections": [
+    ["uno:5V",    "pot0:VCC", "red",   []],
+    ["uno:GND.1", "pot0:GND", "black", []],
+    ["pot0:SIG",  "uno:A0",   "green", []],
+
+    ["uno:5V",    "pot1:VCC", "red",   []],
+    ["uno:GND.1", "pot1:GND", "black", []],
+    ["pot1:SIG",  "uno:A1",   "green", []],
+
+    ["uno:5V",    "pot2:VCC", "red",   []],
+    ["uno:GND.1", "pot2:GND", "black", []],
+    ["pot2:SIG",  "uno:A2",   "green", []],
+
+    ["uno:5V",    "pot3:VCC", "red",   []],
+    ["uno:GND.1", "pot3:GND", "black", []],
+    ["pot3:SIG",  "uno:A3",   "green", []],
+
+    ["uno:5V",    "pot4:VCC", "red",   []],
+    ["uno:GND.1", "pot4:GND", "black", []],
+    ["pot4:SIG",  "uno:A4",   "green", []],
+
+    ["uno:3",     "srv0:PWM", "orange", []],
+    ["uno:5V",    "srv0:V+",  "red",    []],
+    ["uno:GND.2", "srv0:GND", "black",  []],
+
+    ["uno:5",     "srv1:PWM", "orange", []],
+    ["uno:5V",    "srv1:V+",  "red",    []],
+    ["uno:GND.2", "srv1:GND", "black",  []],
+
+    ["uno:6",     "srv2:PWM", "orange", []],
+    ["uno:5V",    "srv2:V+",  "red",    []],
+    ["uno:GND.2", "srv2:GND", "black",  []],
+
+    ["uno:9",     "srv3:PWM", "orange", []],
+    ["uno:5V",    "srv3:V+",  "red",    []],
+    ["uno:GND.2", "srv3:GND", "black",  []],
+
+    ["uno:10",    "srv4:PWM", "orange", []],
+    ["uno:5V",    "srv4:V+",  "red",    []],
+    ["uno:GND.2", "srv4:GND", "black",  []]
+  ]
+}
