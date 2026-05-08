@@ -1,4 +1,4 @@
-# Active Resistance Haptic Rehabilitation Glove
+# Active Resistance Haptic Rehabilitation Glove 🧤🏥
 
 **A Smart Biometric Feedback System for Neuromuscular Recovery**
 
@@ -10,12 +10,12 @@ By measuring user input through high-precision sensors and responding with varia
 
 ---
 
-## 🚀 Key Features (Patent-Ready Concepts)
+## 🚀 Key Features
 
 * **Dynamic Resistance Mapping:** Real-time adjustment of servo tension based on the user's current grip strength.
 * **Variable Gain Control:** Software-defined "recovery curves" that can be adjusted to increase difficulty as the patient gets stronger.
 * **Biometric Telemetry:** Continuous logging of force data and range-of-motion (ROM) metrics for medical progress tracking.
-* **Safety "Kill-Switch" Logic:** Integrated software emergency stop that releases all servo tension if a sudden spike in force is detected (preventing injury).
+* **Safety "Kill-Switch" Logic:** Integrated software emergency stop that releases all servo tension if a sudden spike in force is detected.
 
 ---
 
@@ -44,21 +44,6 @@ The model is built and simulated using the following stack:
 
 ---
 
-## 🔧 Installation & Usage
-
-1. **Local Setup:** Open the project folder in **VS Code**.
-2. **Simulation:** * Ensure the **Wokwi Extension** is installed.
-* Press `F1` and select `Wokwi: Start Simulator`.
-
-
-3. **Operation:** * Rotate the potentiometers in the simulator to represent finger flexion.
-* Observe the servos providing counter-rotational resistance based on the defined `gain` curve.
-* Monitor the **Serial Monitor** for real-time telemetry logs.
-
-
-
----
-
 ## ⚖️ Intellectual Property
 
 **Author:** Meet Potdar
@@ -66,3 +51,16 @@ The model is built and simulated using the following stack:
 **Status:** Research & Development Phase
 
 **Potential Claims:** This project explores a unique method of using real-time sensor normalization to drive mechanical resistance in physical therapy devices.
+
+## 📄 License
+
+This project is licensed under the **MIT License**. This means you are free to use, modify, and distribute the software for both personal and commercial purposes, provided that the original copyright notice and this permission notice are included in all copies or substantial portions of the Software.
+
+---
+
+## 🗺️ Project Roadmap
+
+* [ ] **Phase 1:** Finalize 5-finger independent control logic (Current).
+* [ ] **Phase 2:** Implement "Synergy Grip" mode where fingers respond to the movement of the thumb.
+* [ ] **Phase 3:** Create a GUI Dashboard to visualize telemetry data using React or Next.js.
+* [ ] **Phase 4:** Design a 3D-printable mechanical exoskeleton for the glove in SOLIDWORKS/AutoCAD.
